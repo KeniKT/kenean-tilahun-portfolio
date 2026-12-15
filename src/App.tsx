@@ -261,19 +261,27 @@ export default function App() {
               <p className="section-index">01 / About me</p>
             </Reveal>
             <Reveal className="about-main">
-              <h2 id="about-title">
-                I turn complex systems into seamless, human experiences.
-              </h2>
+              <h2 id="about-title">About Me</h2>
               <div className="about-body">
                 <p>
-                  I&apos;m Kenean, a software engineer and full-stack developer
-                  working across fintech, AI, enterprise platforms, and client
-                  websites.
-                </p>
-                <p>
-                  Whether designing a clean API, architecting a resilient
-                  backend, or building an interface people enjoy using, I focus
-                  on maintainable code that moves a product forward.
+                  I am Kenean Tilahun, a Software Engineer based in Addis Ababa,
+                  Ethiopia, with 5 years of experience building production web
+                  applications across fintech, e-commerce, and AI using React,
+                  Next.js, Node.js, and Django. My work spans payment products
+                  (POS, wallet, vouchers, and gateway integrations) on a
+                  platform that processed over 2 billion Birr, food delivery
+                  systems handling 150,000+ monthly orders, AI-powered SaaS
+                  with RAG and vector search, interactive 3D web experiences,
+                  and business sites for clients like ZK Flowers and BM Coffee
+                  Export.
+                  <br />
+                  <br />
+                  Alongside engineering, I have evaluated and refined frontier
+                  AI models and coding benchmarks, built Moodle e-learning
+                  modules and mentored students as a Computer Science Teaching
+                  Assistant at BITS College, and led community engagement for
+                  GDG on Campus. I am open to full-stack and backend engineering
+                  roles.
                 </p>
                 <a
                   className="underlined-link focus-ring"
